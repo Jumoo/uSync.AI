@@ -1,5 +1,8 @@
 # uSync.AI
 
+[![uSync.AI versions](https://releases.jumoo.co.uk/badges/versions/uSync.AI.svg)](https://releases.jumoo.co.uk/package.html?name=uSync.AI)
+[![uSync.AI downloads](https://releases.jumoo.co.uk/badges/downloads/uSync.AI.svg)](https://www.nuget.org/packages/uSync.AI)
+
 uSync and uSync.Complete support for [Umbraco.AI](https://docs.umbraco.com/ai-in-umbraco).
 Sync AI connections, profiles, contexts, guardrails, settings, prompts and agents between
 environments as files, push and pull them with uSync.Complete, and let AI agents run uSync.
