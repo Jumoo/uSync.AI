@@ -1,6 +1,7 @@
 <Project>
 	<PropertyGroup>
 		<ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+		<CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
 	</PropertyGroup>
 
 	<!-- umbraco libraries for packages. 19.0.0 is the floor Umbraco.AI 19.0.0 itself sets. -->
@@ -27,6 +28,12 @@
 		<PackageVersion Include="Umbraco.AI.Startup" Version="19.0.0" />
 		<PackageVersion Include="Umbraco.AI.Prompt.Startup" Version="19.0.0" />
 		<PackageVersion Include="Umbraco.AI.Agent.Startup" Version="19.0.0" />
+	</ItemGroup>
+
+	<!-- security pins for transitive packages. Umbraco 19.0.0 brings Microsoft.Bcl.Cryptography 10.0.2
+	     (via OpenIddict / Microsoft.IdentityModel.Tokens), which has GHSA-jhxf-6qff-p2jg; 11.0.1 is patched. -->
+	<ItemGroup>
+		<PackageVersion Include="Microsoft.Bcl.Cryptography" Version="11.0.1" />
 	</ItemGroup>
 
 	<!-- source link -->
