@@ -6,6 +6,17 @@ Notable changes to uSync.AI. Each release covers all seven packages (`uSync.AI`,
 
 ## Unreleased
 
+## 19.0.0
+
+First release of the 19 line, for Umbraco 19. Includes everything in 17.0.1.
+
+### Changed
+
+- Targets `net11.0` (.NET 11 SDK) and Umbraco 19.
+- Requires Umbraco 19.0.0+, Umbraco.AI 19.0.0+ and uSync 19.0.0+ (uSync.Complete 19.0.0+ for
+  the Complete packages).
+- Backoffice clients built against `@umbraco-cms/backoffice` 19.0.0.
+
 ## 17.0.1 - 2026-10-26
 
 ### Fixed

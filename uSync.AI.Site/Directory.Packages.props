@@ -10,15 +10,15 @@
     <UmbracoAppLocalIcuVersion Condition="'$(UmbracoAppLocalIcuVersion)' == ''">72.1.0.3</UmbracoAppLocalIcuVersion>
   </PropertyGroup>
   <ItemGroup>
-    <PackageVersion Include="Clean" Version="7.*" />
-    <PackageVersion Include="Umbraco.AI" Version="17.*" />
-    <PackageVersion Include="Umbraco.AI.Agent" Version="17.*" />
-    <PackageVersion Include="Umbraco.AI.OpenAI" Version="17.*" />
-    <PackageVersion Include="Umbraco.AI.Prompt" Version="17.*" />
-    <PackageVersion Include="Umbraco.Cms" Version="17.7.1" />
-    <PackageVersion Include="Umbraco.Cms.DevelopmentMode.Backoffice" Version="17.7.1" />
+    <PackageVersion Include="Clean" Version="19.0.0-rc04" />
+    <PackageVersion Include="Umbraco.AI" Version="19.*" />
+    <PackageVersion Include="Umbraco.AI.Agent" Version="19.*" />
+    <PackageVersion Include="Umbraco.AI.OpenAI" Version="19.*" />
+    <PackageVersion Include="Umbraco.AI.Prompt" Version="19.*" />
+    <PackageVersion Include="Umbraco.Cms" Version="19.0.0" />
+    <PackageVersion Include="Umbraco.Cms.DevelopmentMode.Backoffice" Version="19.0.0" />
     <PackageVersion Include="Microsoft.ICU.ICU4C.Runtime" Version="$(UmbracoAppLocalIcuVersion)" />
-    <PackageVersion Include="uSync" Version="17.*" />
-    <PackageVersion Include="uSync.Complete" Version="17.*" />
+    <PackageVersion Include="uSync" Version="19.*" />
+    <PackageVersion Include="uSync.Complete" Version="19.*" />
   </ItemGroup>
 </Project>

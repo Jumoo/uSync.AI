@@ -1,14 +1,14 @@
 {
   "name": "usync-ai-complete",
   "private": true,
-  "version": "17.0.0",
+  "version": "19.0.0",
   "type": "module",
   "scripts": {
     "watch": "tsc && vite build --watch",
     "build": "tsc && vite build"
   },
   "devDependencies": {
-    "@umbraco-cms/backoffice": "^17.5.0",
+    "@umbraco-cms/backoffice": "^19.0.0",
     "typescript": "^5.9.3",
     "vite": "^8.4.0"
   }
