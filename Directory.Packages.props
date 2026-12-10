@@ -3,30 +3,30 @@
 		<ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
 	</PropertyGroup>
 
-	<!-- umbraco libraries for packages. 17.5.0 is the floor Umbraco.AI 17.5.x itself sets. -->
+	<!-- umbraco libraries for packages. 19.0.0 is the floor Umbraco.AI 19.0.0 itself sets. -->
 	<ItemGroup>
-		<PackageVersion Include="Umbraco.Cms.Core" Version="17.5.0" />
-		<PackageVersion Include="Umbraco.Cms.Web.Website" Version="17.5.0" />
-		<PackageVersion Include="Umbraco.Cms.Api.Management" Version="17.5.0" />
+		<PackageVersion Include="Umbraco.Cms.Core" Version="19.0.0" />
+		<PackageVersion Include="Umbraco.Cms.Web.Website" Version="19.0.0" />
+		<PackageVersion Include="Umbraco.Cms.Api.Management" Version="19.0.0" />
 	</ItemGroup>
 
 	<!-- uSync -->
 	<ItemGroup>
-		<PackageVersion Include="uSync.BackOffice" Version="17.4.3" />
+		<PackageVersion Include="uSync.BackOffice" Version="19.0.0" />
 	</ItemGroup>
 
 	<!-- uSync.Complete (for uSync.AI.Complete) -->
 	<ItemGroup>
-		<PackageVersion Include="uSync.Expansions.Core" Version="17.5.0" />
-		<PackageVersion Include="uSync.Publisher" Version="17.5.0" />
+		<PackageVersion Include="uSync.Expansions.Core" Version="19.0.0" />
+		<PackageVersion Include="uSync.Publisher" Version="19.0.0" />
 	</ItemGroup>
 
 	<!-- Umbraco.AI -->
 	<ItemGroup>
-		<PackageVersion Include="Umbraco.AI.Core" Version="17.5.2" />
-		<PackageVersion Include="Umbraco.AI.Startup" Version="17.5.2" />
-		<PackageVersion Include="Umbraco.AI.Prompt.Startup" Version="17.3.0" />
-		<PackageVersion Include="Umbraco.AI.Agent.Startup" Version="17.3.0" />
+		<PackageVersion Include="Umbraco.AI.Core" Version="19.0.0" />
+		<PackageVersion Include="Umbraco.AI.Startup" Version="19.0.0" />
+		<PackageVersion Include="Umbraco.AI.Prompt.Startup" Version="19.0.0" />
+		<PackageVersion Include="Umbraco.AI.Agent.Startup" Version="19.0.0" />
 	</ItemGroup>
 
 	<!-- source link -->
