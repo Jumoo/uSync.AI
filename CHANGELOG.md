@@ -6,7 +6,7 @@ Notable changes to uSync.AI. Each release covers all seven packages (`uSync.AI`,
 
 ## Unreleased
 
-## 19.0.0
+## 19.0.0 - 2026-12-10
 
 First release of the 19 line, for Umbraco 19. Includes everything in 17.0.1.
 
@@ -16,6 +16,9 @@ First release of the 19 line, for Umbraco 19. Includes everything in 17.0.1.
 - Requires Umbraco 19.0.0+, Umbraco.AI 19.0.0+ and uSync 19.0.0+ (uSync.Complete 19.0.0+ for
   the Complete packages).
 - Backoffice clients built against `@umbraco-cms/backoffice` 19.0.0.
+- Pins `Microsoft.Bcl.Cryptography` to 11.0.1. Umbraco 19.0.0 brings 10.0.2, which has a
+  high-severity advisory ([GHSA-jhxf-6qff-p2jg](https://github.com/advisories/GHSA-jhxf-6qff-p2jg)).
+  ([#38](https://github.com/Jumoo/uSync.AI/pull/38))
 
 ## 17.0.1 - 2026-10-26
 
